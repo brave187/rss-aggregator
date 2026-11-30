@@ -677,3 +677,5 @@
 2026-11-26T07:00:00 https://office365itpros.com/2026/11/26/microsoft-365-backup-entra
 2026-11-27T07:00:00 https://office365itpros.com/2026/11/27/here-string-powershell
 2026-11-27T12:21:33 https://www.cloudcook.ch/intune-can-audit-cis-now-please-dont-break-onedrive-again
+2026-11-30T07:00:00 https://office365itpros.com/2026/11/30/microsoft-365-backup-costs-2
+2026-11-30T00:00:00 https://blog.icewolf.ch/archive/2026/11/30/jabra-direct-update-december-2026
