@@ -683,3 +683,8 @@
 2026-12-01T22:34:57 https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike
 2026-12-01T22:24:21 https://techcommunity.microsoft.com/t5/windows-it-pro-blog/windows-news-you-can-use-november-2026/ba-p/4552397
 2026-12-01T07:00:00 https://office365itpros.com/2026/12/01/microsoft-365-for-it-pros-138
+2026-12-03T07:00:00 https://office365itpros.com/2026/12/03/loop-container-got-so-large
+2026-12-03T02:34:26 https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor
+2026-12-02T19:04:17 https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/capping-tempdb-in-sql-server-2025-resource-governor-in-standard/ba-p/4573219
+2026-12-02T19:04:01 https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/migrating-an-entra-connect-sync-custom-source-anchor/ba-p/4573237
+2026-12-02T17:21:54 https://techcommunity.microsoft.com/t5/microsoft-365-blog/create-and-edit-diagrams-with-microsoft-visio-desktop-mcp/ba-p/4571756
