@@ -689,3 +689,4 @@
 2026-12-02T19:04:01 https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/migrating-an-entra-connect-sync-custom-source-anchor/ba-p/4573237
 2026-12-02T17:21:54 https://techcommunity.microsoft.com/t5/microsoft-365-blog/create-and-edit-diagrams-with-microsoft-visio-desktop-mcp/ba-p/4571756
 2026-12-04T07:00:00 https://office365itpros.com/2026/12/04/companion-apps-arise-from-dead
+2026-12-04T17:27:41 https://techcommunity.microsoft.com/t5/windows-it-pro-blog/what-s-new-in-windows-365-november-2026-recap/ba-p/4558779
