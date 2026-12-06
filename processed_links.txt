@@ -690,3 +690,4 @@
 2026-12-02T17:21:54 https://techcommunity.microsoft.com/t5/microsoft-365-blog/create-and-edit-diagrams-with-microsoft-visio-desktop-mcp/ba-p/4571756
 2026-12-04T07:00:00 https://office365itpros.com/2026/12/04/companion-apps-arise-from-dead
 2026-12-04T17:27:41 https://techcommunity.microsoft.com/t5/windows-it-pro-blog/what-s-new-in-windows-365-november-2026-recap/ba-p/4558779
+2026-12-06T00:00:00 https://blog.icewolf.ch/archive/2026/12/06/powertoys-v0-102-3290-released
