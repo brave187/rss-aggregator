@@ -692,3 +692,4 @@
 2026-12-04T17:27:41 https://techcommunity.microsoft.com/t5/windows-it-pro-blog/what-s-new-in-windows-365-november-2026-recap/ba-p/4558779
 2026-12-06T00:00:00 https://blog.icewolf.ch/archive/2026/12/06/powertoys-v0-102-3290-released
 2026-12-07T07:00:00 https://office365itpros.com/2026/12/07/archive-mailbox-api
+2026-12-08T07:00:00 https://office365itpros.com/2026/12/08/exchange-server-owa-vulnerabilities
