@@ -700,3 +700,8 @@
 2026-12-09T17:53:01 https://techcommunity.microsoft.com/t5/exchange-team-blog/released-december-2026-exchange-server-security-updates/ba-p/4579442
 2026-12-09T14:30:00 https://build5nines.com/microsoft-ai-safety-regulations-unchecked-automation
 2026-12-09T06:00:00 https://techcommunity.microsoft.com/t5/microsoft-security-community/least-privilege-device-visibility-in-microsoft-purview/ba-p/4579218
+2026-12-10T21:37:56 https://techcommunity.microsoft.com/t5/exchange-team-blog/addressing-the-exchange-server-december-2026-vulnerability-cve/ba-p/4579588
+2026-12-10T21:34:30 https://techcommunity.microsoft.com/t5/exchange-team-blog/released-exchange-subscription-edition-se-cumulative-update-1/ba-p/4581076
+2026-12-10T17:00:00 https://techcommunity.microsoft.com/t5/windows-it-pro-blog/configure-windows-quality-update-experience-during-oobe/ba-p/4580795
+2026-12-10T17:00:00 https://build5nines.com/ai-writes-code-fast-agile-principles-more-important
+2026-12-10T07:00:00 https://office365itpros.com/2026/12/10/companion-app-powershell
