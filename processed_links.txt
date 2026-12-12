@@ -709,3 +709,8 @@
 2026-12-10T22:40:35 https://techcommunity.microsoft.com/t5/microsoft-teams-blog/what-s-new-in-microsoft-teams-october-december-2026/ba-p/4572650
 2026-12-10T19:16:29 https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-the-new-ddm-available-app-experience-in-microsoft/ba-p/4580816
 2026-12-10T19:00:00 https://techcommunity.microsoft.com/t5/intune-customer-success/introducing-desktop-onboarding-for-windows-autopilot-device/ba-p/4580811
+2026-12-12T03:20:24 https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex
+2026-12-11T21:40:18 https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance
+2026-12-11T20:00:00 https://techcommunity.microsoft.com/t5/windows-it-pro-blog/vbscript-deprecation-frequently-asked-questions/ba-p/4581478
+2026-12-11T18:45:25 https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/introducing-ingest-time-normalization-in-microsoft-sentinel-with/ba-p/4581163
+2026-12-11T17:00:00 https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal
