@@ -722,3 +722,7 @@
 2026-12-14T18:45:07 https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds
 2026-12-14T18:08:25 https://techcommunity.microsoft.com/t5/microsoft-security-community/microsoft-cybersecurity-reference-architectures-mcra/ba-p/4581591
 2026-12-14T17:00:00 https://techcommunity.microsoft.com/t5/exchange-team-blog/announcing-general-availability-of-customized-message-trace/ba-p/4581133
+2026-12-16T07:00:00 https://office365itpros.com/2026/12/16/restrict-default-folder-permission
+2026-12-15T19:39:37 https://techcommunity.microsoft.com/t5/exchange-team-blog/resetting-asp-net-keys-on-exchange-servers/ba-p/4581608
+2026-12-15T18:20:49 https://techcommunity.microsoft.com/t5/microsoft-security-community/ai-agents-are-your-new-insiders-you-can-now-see-what-they-can/ba-p/4581144
+2026-12-15T17:19:58 https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-pim-just-in-time-access-for-the/ba-p/4582060
