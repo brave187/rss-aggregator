@@ -726,3 +726,5 @@
 2026-12-15T19:39:37 https://techcommunity.microsoft.com/t5/exchange-team-blog/resetting-asp-net-keys-on-exchange-servers/ba-p/4581608
 2026-12-15T18:20:49 https://techcommunity.microsoft.com/t5/microsoft-security-community/ai-agents-are-your-new-insiders-you-can-now-see-what-they-can/ba-p/4581144
 2026-12-15T17:19:58 https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-pim-just-in-time-access-for-the/ba-p/4582060
+2026-12-16T18:16:28 https://techcommunity.microsoft.com/t5/microsoft-365-blog/how-to-build-the-enterprise-learning-loop/ba-p/4582543
+2026-12-16T17:00:00 https://techcommunity.microsoft.com/t5/microsoft-intune-blog/what-s-new-in-microsoft-intune-december/ba-p/4537398
