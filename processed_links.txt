@@ -728,3 +728,6 @@
 2026-12-15T17:19:58 https://techcommunity.microsoft.com/t5/microsoft-entra-blog/what-s-new-in-microsoft-entra-pim-just-in-time-access-for-the/ba-p/4582060
 2026-12-16T18:16:28 https://techcommunity.microsoft.com/t5/microsoft-365-blog/how-to-build-the-enterprise-learning-loop/ba-p/4582543
 2026-12-16T17:00:00 https://techcommunity.microsoft.com/t5/microsoft-intune-blog/what-s-new-in-microsoft-intune-december/ba-p/4537398
+2026-12-16T20:56:26 https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078
+2026-12-16T19:00:00 https://techcommunity.microsoft.com/t5/microsoft-intune-blog/essential-intune-reading-list-mvp-community-content-for-2026/ba-p/4581122
+2026-12-16T18:00:00 https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/expanding-microsoft-sentinel-ccf-support-to-azure-government/ba-p/4580104
