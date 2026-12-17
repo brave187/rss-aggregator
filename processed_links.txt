@@ -731,3 +731,5 @@
 2026-12-16T20:56:26 https://techcommunity.microsoft.com/t5/exchange-team-blog/reminder-smtp-auth-basic-authentication-will-be-disabled-by/ba-p/4583078
 2026-12-16T19:00:00 https://techcommunity.microsoft.com/t5/microsoft-intune-blog/essential-intune-reading-list-mvp-community-content-for-2026/ba-p/4581122
 2026-12-16T18:00:00 https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/expanding-microsoft-sentinel-ccf-support-to-azure-government/ba-p/4580104
+2026-12-17T07:00:00 https://office365itpros.com/2026/12/17/outlook-classic-support-2035
+2026-12-17T00:00:00 https://blog.icewolf.ch/archive/2026/12/17/exchange-server-se-cu1
