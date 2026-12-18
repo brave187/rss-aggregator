@@ -737,3 +737,6 @@
 2026-12-17T19:33:36 https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-cve-2026-105519-upgrade-guidance-and-azure-waf/ba-p/4581166
 2026-12-17T19:02:01 https://techcommunity.microsoft.com/t5/microsoft-defender-blog/protect-against-agentic-offensive-frameworks-with-microsoft/ba-p/4583399
 2026-12-17T14:51:00 https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/calculate-security-copilot-scu-usage/ba-p/4578788
+2026-12-18T07:00:00 https://office365itpros.com/2026/12/18/linkedin-info-user-profile
+2026-12-18T00:00:00 https://blog.icewolf.ch/archive/2026/12/18/azure-storage-explorer-1-48-0
+2026-12-18T00:00:00 https://blog.icewolf.ch/archive/2026/12/18/microsoftplaces-powershell-module-2-1-16-has-been-released
