@@ -740,3 +740,5 @@
 2026-12-18T07:00:00 https://office365itpros.com/2026/12/18/linkedin-info-user-profile
 2026-12-18T00:00:00 https://blog.icewolf.ch/archive/2026/12/18/azure-storage-explorer-1-48-0
 2026-12-18T00:00:00 https://blog.icewolf.ch/archive/2026/12/18/microsoftplaces-powershell-module-2-1-16-has-been-released
+2026-12-18T00:50:42 https://techcommunity.microsoft.com/t5/microsoft-entra-blog/external-id-unveils-new-advanced-branding-and-visual/ba-p/4581492
+2026-12-18T00:15:24 https://techcommunity.microsoft.com/t5/windows-it-pro-blog/get-ready-for-per-app-camera-microphone-and-location-controls/ba-p/4583436
