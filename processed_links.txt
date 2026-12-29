@@ -755,3 +755,4 @@
 2026-12-23T22:22:29 https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal
 2026-12-27T00:00:00 https://blog.icewolf.ch/archive/2026/12/27/microsoftplaces-powershell-module-2-1-19-has-been-released
 2026-12-28T00:00:00 https://blog.icewolf.ch/archive/2026/12/28/update-teams-holidays-for-2027
+2026-12-28T16:00:00 https://techcommunity.microsoft.com/t5/microsoft-entra-blog/holiday-how-to-part-3-secure-access-to-ai-apps-and-agents-in/ba-p/4583090
