@@ -760,3 +760,4 @@
 2026-12-29T00:00:00 https://blog.icewolf.ch/archive/2026/12/29/powershell-module-microsoft-online-sharepoint-powershell-16-0-27911-12001
 2026-12-30T00:00:00 https://blog.icewolf.ch/archive/2026/12/30/microsoft-graph-user-configuration-API
 2026-12-30T00:00:00 https://blog.icewolf.ch/archive/2026/12/30/psresourceget-2-0-0-preview1
+2026-12-31T02:52:48 https://levelupm365.com/2026/12/30/2026-year-in-review-a-big-thank-you
