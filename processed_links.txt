@@ -761,3 +761,5 @@
 2026-12-30T00:00:00 https://blog.icewolf.ch/archive/2026/12/30/microsoft-graph-user-configuration-API
 2026-12-30T00:00:00 https://blog.icewolf.ch/archive/2026/12/30/psresourceget-2-0-0-preview1
 2026-12-31T02:52:48 https://levelupm365.com/2026/12/30/2026-year-in-review-a-big-thank-you
+2026-12-31T18:33:01 https://levelupm365.com/2026/12/31/microsoft-365-roadmap-updates-january-2027
+2026-12-31T00:00:00 https://blog.icewolf.ch/archive/2026/12/31/microsoft-copilot-managed-runtime-is-GA
